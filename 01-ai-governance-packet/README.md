@@ -1,5 +1,5 @@
 # AI Governance & Risk Assessment Memo: Scaling Contact Center Copilot
-
+*Disclaimer: All memos, organizations (e.g., Siam Horizon Bank), and scenarios in this portfolio are synthetic/fictional, created solely for educational and architectural demonstration.*
 **To:** Steering Committee — Retail Banking Operations, Risk & IT (Siam Horizon Bank, Bangkok)  
 **From:** Digital Transformation & AI Governance Advisory (Concept Artifact)  
 **Date:** December 2026  
